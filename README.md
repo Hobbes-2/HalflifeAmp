@@ -2,9 +2,14 @@ Halflife Amp
 
 A portable amp made for the Hackclub Halflife! This amp is 100mm x 100mm total, including the case. It has three knobs, a female headphone jack, and a female aux jack. Its meant to be used with headphones or a aux speaker, as there is no built in speaker.
 
-I was reading some books, as one does, and I was marveling at the various pieces of tech that people were carrying. Specifically, the "worse" of the such. Things like old battered phones, devices, the like. The cassette player from 20th Century Boys is what inspired me to do this particular project. (And the fact that I kept tripping on my headphones cord while playing my bass.) Its meant to have tape, stickers, and other such things on it - be imperfect. Its barely functional to be honest, but it works nonetheless, which personally i feel like adds to the character of the device. (Call me crazy) 
+I was reading some books, as one does, and I was marveling at the various pieces of tech that people were carrying. Specifically, the "worse" of the such. Things like old battered phones, devices, the like. The cassette player from 20th Century Boys is what inspired me to do this particular project. (And the fact that I kept tripping on my headphones cord while playing my bass.) Its meant to have tape, stickers, and other such things on it - be imperfect. Its barely functional to be honest, but it works nonetheless, which personally i feel like adds to the character of the device. (Call me crazy) I did refactor it to make use of screws, as per request of reviewers, as well as actually drilled holes for the ports. (Turns out the 3d models i had werent up to date either, oops). Overall I really enjoyed this project, especially since it didnt require any software elements.
+
+
+
 
 Schematics
+
+
 
 
 <img width="1084" height="626" alt="Screenshot_20261025_233456" src="https://github.com/user-attachments/assets/1399e4a4-0d7e-45e7-941f-aeeaa04180f1" />
@@ -12,10 +17,14 @@ Schematics
 
 
 
+
+
 PCB
 
 
-<img width="552" height="762" alt="Screenshot_20261025_233427" src="https://github.com/user-attachments/assets/a33def78-9e1a-461c-99ad-a6b76900f190" />
+
+
+<img width="534" height="770" alt="Screenshot_20261207_164158" src="https://github.com/user-attachments/assets/996f966a-9a9d-4fa9-91e1-a6eaabd96dff" />
 
 
 
@@ -23,18 +32,30 @@ PCB
 3D Render
 
 
-<img width="552" height="762" alt="Screenshot_20261025_233438" src="https://github.com/user-attachments/assets/24531eaa-ee87-45a7-8223-e8452424897b" />
+
+
+<img width="679" height="714" alt="Screenshot_20261209_183609" src="https://github.com/user-attachments/assets/83d2b6fb-6b37-4131-8276-eb516b62b208" />
+
+
 
 
 
 Case
 
 
-<img width="987" height="578" alt="Screenshot_20261025_232558" src="https://github.com/user-attachments/assets/072f9bec-7314-43c5-8ade-373dd02124fe" />
 
 
 
-:D
+<img width="1222" height="741" alt="Screenshot_20261209_185018" src="https://github.com/user-attachments/assets/172633a4-7a32-47e9-903c-b25ca3c4b644" />
+<img width="1198" height="724" alt="Screenshot_20261209_185044" src="https://github.com/user-attachments/assets/4225c456-3d0a-4c3b-838d-7379a659e655" />
+<img width="1095" height="675" alt="Screenshot_20261209_185059" src="https://github.com/user-attachments/assets/ce292c82-48d4-44f0-aa80-87685e2755dd" />
+
+
+
+
+
+
+:0
 
 
 # Bill of Materials (BOM)
