@@ -3938,7 +3938,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_TT_P0915N"
+		(property "Footprint" "EditedFootprints:Potentiometer_TT_P0915N"
 			(at 231.14 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4535,7 +4535,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_TT_P0915N"
+		(property "Footprint" "EditedFootprints:Potentiometer_TT_P0915N"
 			(at 217.17 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5940,7 +5940,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_TT_P0915N"
+		(property "Footprint" "EditedFootprints:Potentiometer_TT_P0915N"
 			(at 243.84 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -6408,7 +6408,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_Switronic_ST-005-G_horizontal"
+		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ-3523-SMT_Horizontal"
 			(at 105.41 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6488,7 +6488,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NJ2FD-V_Vertical"
+		(property "Footprint" "EditedFootprints:Jack_6.35mm_Neutrik_NJ2FD-V_Vertical"
 			(at 147.32 41.91 0)
 			(hide yes)
 			(show_name no)

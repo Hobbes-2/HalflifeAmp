@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "EditedFootprints") (type "KiCad") (uri "/home/kiko/Downloads/KicadMods/EditedFootprints.pretty") (options "") (descr ""))
+)
