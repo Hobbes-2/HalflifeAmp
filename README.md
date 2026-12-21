@@ -70,9 +70,9 @@ Case
 | Capacitor 10µF | 1 | $0.28 | $0.28 | [DigiKey](https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/GMC21X6S106K6R3NT/28882501) |
 | Capacitor 100µF | 2 | $1.02 | $2.04 | [DigiKey](https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/GMC31X5R107M10NT/18151070) |
 | Audio Jack | 1 | $2.21 | $2.21 | [DigiKey](https://www.digikey.com/en/products/detail/switchcraft-inc/35RASMT4BHNTRX/1288817) |
-| 9V Connector Pins | 1 | $0.41 | $0.41 | [DigiKey](https://www.digikey.com/en/products/detail/samtec-inc/SSA-102-W-T/1105910) |
+| 9V Connector Pins | 1 | $0.76 | $0.76 | [DigiKey](https://www.digikey.com/en/products/detail/samtec-inc/SSA-104-W-T/1105908) |
 | NJ2FD-V (Amp Jack) | 1 | $1.24 | $1.24 | [Mouser](https://www.mouser.com/en/ProductDetail/Neutrik/NJ2FD-V?qs=2AuUxvzm3x8JdKlzelpdqQ%3D%3D) |
-| BC550 Transistor | 3 | $0.28 | $0.84 | [DigiKey](https://www.digikey.com/en/products/detail/onsemi/BC550CTA/974185?s=N4IgjCBcoLQKxVAYygMwIYBsDOBTANCAPZQDaIATCALoC%2BthVk5AQgMJxwAMABDYQDZEIAJYATKCBhguVQgAcALpJCFFAT3m5JY7CnpA) |
+| BC550 Transistor | 3 | $0.28 | $0.84 | [DigiKey](https://www.digikey.com/en/products/detail/onsemi/BC550CTA/974185) |
 | Resistor 4.7kΩ | 4 | $0.10 | $0.40 | [DigiKey](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF18JT4K70/1741708) |
 | Resistor 100kΩ | 5 | $0.10 | $0.50 | [DigiKey](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF18JT100K/1741564) |
 | Resistor 10kΩ | 3 | $0.10 | $0.30 | [DigiKey](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF18JT10K0/1741566) |
@@ -83,8 +83,8 @@ Case
 | Resistor 220kΩ | 1 | $0.10 | $0.10 | [DigiKey](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF18JT220K/1741641) |
 | TLV1117-33 | 1 | $0.46 | $0.46 | [DigiKey](https://www.digikey.com/en/products/detail/texas-instruments/TLV1117-33CDCYR/1216718) |
 | TL072 | 1 | $1.00 | $1.00 | [DigiKey](https://www.digikey.com/en/products/detail/texas-instruments/TL072IP/563039) |
-| Power (Dual 9V Battery Holder) | 1 | $7.00 | $7.00 | [Amazon](https://www.amazon.com/DaierTek-Battery-Holder-Switch-Black/dp/B07YBZ18VS/ref=sr_1_6?crid=1U9ZB5Y0CWZNM&dib=eyJ2IjoiMSJ9.WRwbqtY6HXsnho_s_Ua6KwJcvSdgK72wzs4y71n4mX0wuluCSoSpyxYBsTnNdWsVK5ykWO_P8_aoQiro7uqYw4BO5U566xs4aXB9pBMJ043hSb54WlC2Rm8CDNvTsYO0apJb04Nmt2BlHuVpW2ucP8qgKjfWmtev5D5PMKTWea-xYShZCzaWs1yMrRot46WSNp7Ux8LNu12TTWS7NfNXQYKgUgsd8yXQauVQrGsN2vo.Yd12tfIeqCmiwpr1zeERkcti0l5q6xaZQRHXPPpXT48&dib_tag=se&keywords=dual+9v+battery+holder&qid=1792977639&sprefix=dual+9v+battery+holder%2Caps%2C179&sr=8-6) |
-| Potentiometer | 3 | $2.65 | $7.95 | [DigiKey](https://www.digikey.com/en/products/detail/tt-electronics-bi/P0915N-FC15BR100K/5957453?s=N4IgTCBcDaIAoAYCcBGArAOQLQDEDC6AQgEooIIDSIAugL5A) |
+| Power (Dual 9V Battery Holder) | 1 | $7.00 | $7.00 | [Amazon](https://www.amazon.com/DaierTek-Battery-Holder-Switch-Black/dp/B07YBZ18VS/) |
+| Potentiometer | 3 | $2.65 | $7.95 | [DigiKey](https://www.digikey.com/en/products/detail/tt-electronics-bi/P0915N-FC15BR100K/5957453) |
 | PCB | 1 | $7.00 | $7.00 | [JLCPCB](https://jlcpcb.com/) |
 | Case | 1 | $12.00 | $12.00 | Printing Legion |
 | M3 × 0.5 Phillips Pan-Head Screws | 100 | $0.0517 | $5.17 | [DigiKey](https://www.digikey.com/en/products/detail/bfirst-industrial/MPMS-003-0008-PH/274954) |
