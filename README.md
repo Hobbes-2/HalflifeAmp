@@ -67,8 +67,8 @@ Case
 | Capacitor 0.01µF | 1 | $0.11 | $0.11 | [DigiKey](https://www.digikey.com/en/products/detail/murata-electronics/GRM033R71A103KA01D/702460) |
 | Capacitor 4.7µF | 3 | $0.73 | $2.19 | [DigiKey](https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/GMC10X7R475K10NT/24343641) |
 | Capacitor 470pF | 1 | $0.11 | $0.11 | [DigiKey](https://www.digikey.com/en/products/detail/murata-electronics/GRM033R71E471KA01D/702446) |
-| Capacitor 10µF | 1 | $0.28 | $0.28 | [DigiKey](https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/GMC21X6S106K6R3NT/28882501?s=N4IgjCBcoGwJxVAYygMwIYBsDOBTANCAPZQDaIALAAxwDMdIAuoQA4AuUIAymwE4CWAOwDmIAL6EATFQoJoIFJAw4CxMuCoACAK0AxJqw6QQAVUH82AeVQBZXOmwBXXrnGEAtAFZECtFjyEJJDkkkxi4UA) |
-| Capacitor 100µF | 2 | $1.02 | $2.04 | [DigiKey](https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/GMC31X6S107M4R0NT/30359890) |
+| Capacitor 10µF | 1 | $0.28 | $0.28 | [DigiKey](https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/GMC21X6S106K6R3NT/28882501) |
+| Capacitor 100µF | 2 | $1.02 | $2.04 | [DigiKey](https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/GMC31X5R107M10NT/18151070) |
 | Audio Jack | 1 | $2.21 | $2.21 | [DigiKey](https://www.digikey.com/en/products/detail/switchcraft-inc/35RASMT4BHNTRX/1288817) |
 | 9V Connector Pins | 1 | $0.41 | $0.41 | [DigiKey](https://www.digikey.com/en/products/detail/samtec-inc/SSA-102-W-T/1105910) |
 | NJ2FD-V (Amp Jack) | 1 | $1.24 | $1.24 | [Mouser](https://www.mouser.com/en/ProductDetail/Neutrik/NJ2FD-V?qs=2AuUxvzm3x8JdKlzelpdqQ%3D%3D) |
