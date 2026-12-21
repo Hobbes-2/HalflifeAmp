@@ -1,4 +1,4 @@
-Halflife Amp
+## Halflife Amp
 
 A portable amp made for the Hackclub Halflife! This amp is 100mm x 100mm total, including the case. It has three knobs, a female headphone jack, and a female aux jack. Its meant to be used with headphones or a aux speaker, as there is no built in speaker.
 
@@ -12,7 +12,9 @@ Schematics
 
 
 
-<img width="1084" height="626" alt="Screenshot_20261025_233456" src="https://github.com/user-attachments/assets/1399e4a4-0d7e-45e7-941f-aeeaa04180f1" />
+
+<img width="1183" height="666" alt="Screenshot_20261220_203723" src="https://github.com/user-attachments/assets/7a6764c6-d0c8-4bf8-905f-9bc22239384f" />
+
 
 
 
@@ -24,7 +26,9 @@ PCB
 
 
 
-<img width="534" height="770" alt="Screenshot_20261207_164158" src="https://github.com/user-attachments/assets/996f966a-9a9d-4fa9-91e1-a6eaabd96dff" />
+
+<img width="473" height="808" alt="Screenshot_20261220_211128" src="https://github.com/user-attachments/assets/15046a56-c6a7-4286-b0d6-db99a3571c4e" />
+
 
 
 
@@ -34,7 +38,10 @@ PCB
 
 
 
-<img width="679" height="714" alt="Screenshot_20261209_183609" src="https://github.com/user-attachments/assets/83d2b6fb-6b37-4131-8276-eb516b62b208" />
+
+
+<img width="580" height="871" alt="Screenshot_20261220_203853" src="https://github.com/user-attachments/assets/6861b05c-26c4-41ad-a6f0-bc950ca4b3d6" />
+
 
 
 
